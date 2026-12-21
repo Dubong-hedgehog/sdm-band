@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>떡잎밴드 첫 공연</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="1월 9일 토요일, 연신내 인디스테이션. 관람 신청 받아요.">
+<meta property="og:title" content="떡잎밴드 첫 공연">
+<meta property="og:description" content="어쩌다 보니 공연을 하게 되었다. 많이 와주면 좋겠다">
+<meta property="og:image" content="https://여기에-내-주소.vercel.app/images/og.jpg">
+<link rel="icon" href="images/drum.webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ① 포스터 -->
+<section id="v-poster" class="view poster">
+  <button id="enter" type="button">
+    <img src="images/poster.webp" width="1080" height="1181" alt="떡잎밴드 첫 공연. 2027년 1월 9일 토요일, 연신내 인디스테이션">
+    <span class="hand">눌러서 입장하기</span>
+  </button>
+</section>
+
+<!-- ③④⑬ 메인 -->
+<main id="v-main" class="view page" hidden>
+  <h1>떡잎밴드 첫 공연</h1>
+  <p class="lead">참가비는 전액 기부돼요</p>
+  <!-- 단체사진: images/members.jpg 로 넣으면 자동으로 보여요 -->
+  <div class="photo"><span>멤버 단체사진 준비 중</span><img src="images/members.jpg" alt="떡잎밴드 멤버 단체사진" onerror="this.remove()"></div>
+  <h2 class="bl">우리는 다섯 명</h2>
+  <ul class="members">
+    <li><img src="images/bass.webp" alt=""><b>신유진</b><span>베이스</span></li>
+    <li><img src="images/drum.webp" alt=""><b>왕중량</b><span>드럼</span></li>
+    <li><img src="images/keys.webp" alt=""><b>송주연</b><span>건반</span></li>
+    <li><img src="images/guitar.webp" alt=""><b>최수영</b><span>기타 &amp; 보컬</span></li>
+    <li><img src="images/mic.webp" alt=""><b>이정환</b><span>보컬</span></li>
+  </ul>
+  <h2 class="bl">언제, 어디서</h2>
+  <div id="when"></div>
+  <!-- 장소가 바뀌면 아래 주소와 카카오맵 링크를 함께 바꿔주세요 -->
+  <p class="mu">은평생활문화센터 지하 1층<br>서울 은평구 연서로29길 19</p>
+  <a class="btn o" style="margin-top:12px" target="_blank" rel="noopener" href="https://map.kakao.com/link/map/1884236373">카카오맵에서 보기</a>
+  <h2 class="re">셋리스트</h2>
+  <p class="secret">비공개♡<small>현장에서 확인하세요</small></p>
+  <h2 class="gr">100% 기부공연</h2>
+  <p id="charity"></p>
+  <h2 class="pu">못 오지만 기부하고 싶다면</h2>
+  <p>신청 없이 바로 보내주세요. 입금자명 뒤에 <b>"기부"</b>를 붙여주세요. 예: 김떡잎기부</p>
+  <div class="account"></div>
+  <h2 class="pu">방명록</h2>
+  <p>관람이 확정된 분들이 남긴 한마디</p>
+  <div id="notes"></div>
+  <p class="center"><a href="#me">내 신청 확인하기</a></p>
+</main>
+<div id="dock" hidden><div><b id="count"></b><small id="sub"></small></div><a class="btn" id="go" href="#apply">관람 신청하기</a></div>
+
+<!-- ⑤⑧ 신청 / ⑥ 완료 / ⑦⑫ 내 신청 / 운영진 -->
+<main id="v-apply" class="view page" hidden></main>
+<main id="v-done" class="view page" hidden></main>
+<main id="v-me" class="view page" hidden></main>
+<main id="v-admin" class="view page wide" hidden></main>
+
+<canvas id="crayon" aria-hidden="true" hidden></canvas>
+<dialog id="ask"></dialog>
+<div id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
