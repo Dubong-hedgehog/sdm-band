@@ -22,8 +22,8 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
 #v-main{padding-bottom:130px}
 #v-main h1{display:inline-block;padding-bottom:14px;background:url(images/line.png) left bottom/100% 14px no-repeat}
 .lead{margin:10px 0 18px;font:700 27px/1.2 Gaegu,"Pretendard Variable",sans-serif;word-spacing:-.2em;color:var(--gr)}
-.photo{position:relative;aspect-ratio:16/10;border:2px dashed #a9a9b6;border-radius:16px;display:grid;place-items:center;background:#f5f3fb;color:var(--mu);overflow:hidden}
-.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
+.photo video{display:block;width:100%;height:100%;object-fit:cover}
 .members{list-style:none}
 .members li{display:grid;grid-template-columns:50px 1fr auto;align-items:center;gap:14px;height:58px;border-bottom:1.5px dashed var(--ln)}
 .members img{max-width:50px;max-height:48px;margin:auto}
